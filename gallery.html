@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Art Gallery – Gallery</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="title">
+    <h1>ART GALLERY</h1>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a>
+    </nav>
+</header>
+
+
+<!-- SECTION 1: City 1–5 (for positioning examples) -->
+<main class="gallery">
+
+    <h2>Cities & Landscapes</h2>
+
+    <section class="positioning-examples">
+
+        <!-- City 1 – relative -->
+        <figure class="artwork relative">
+            <img src="Images/city1.jpg" alt="City 1">
+            <figcaption>City 1 (relative positioning)</figcaption>
+        </figure>
+
+        <!-- City 2 – absolute -->
+        <figure class="artwork absolute">
+            <img src="Images/city2.jpg" alt="City 2">
+            <figcaption>City 2 (absolute positioning)</figcaption>
+        </figure>
+
+        <!-- City 3 – sticky -->
+        <figure class="artwork sticky">
+            <img src="Images/city3.jpg" alt="City 3">
+            <figcaption>City 3 (sticky positioning)</figcaption>
+        </figure>
+
+        <!-- City 4 – static -->
+        <figure class="artwork static">
+            <img src="Images/city4.jpg" alt="City 4">
+            <figcaption>City 4 (static positioning)</figcaption>
+        </figure>
+
+        <!-- City 5 – iframe-box (scrollable image) -->
+        <figure class="iframe-box">
+            <img class="art-iframe" src="Images/city5.jpg" alt="City 5">
+            <figcaption>City 5 (iframe-box)</figcaption>
+        </figure>
+
+    </section>
+
+
+    <!-- GREEN BOX QUESTION -->
+    <section class="floating-box">
+        <p>
+            Which one was your favorite?<br>
+            <strong>They are all nice, I know.</strong>
+        </p>
+    </section>
+
+
+    <!-- Z-INDEX STACK: Cities 6–10 -->
+    <section class="z-stack-inline">
+
+        <figure class="z-box z-n1">
+            <img src="Images/city6.jpg" alt="City 6">
+            <figcaption>City 6 (z-n1)</figcaption>
+        </figure>
+
+        <figure class="z-box z-o">
+            <img src="Images/city7.jpg" alt="City 7">
+            <figcaption>City 7 (z-0)</figcaption>
+        </figure>
+
+        <figure class="z-box z-1">
+            <img src="Images/city8.jpg" alt="City 8">
+            <figcaption>City 8 (z-1)</figcaption>
+        </figure>
+
+        <figure class="z-box z-2">
+            <img src="Images/city9.jpg" alt="City 9">
+            <figcaption>City 9 (z-2)</figcaption>
+        </figure>
+
+        <figure class="z-box z-3">
+            <img src="Images/city10.jpg" alt="City 10">
+            <figcaption>City 10 (z-3)</figcaption>
+        </figure>
+
+    </section>
+
+</main>
+
+
+<footer class="fixed-footer">
+    Art Gallery – Exploring the Beauty of Cities
+</footer>
+
+</body>
+</html>

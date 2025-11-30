@@ -1,0 +1,181 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL TYPOGRAPHY */
+body {
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f9f9f9;
+}
+
+h1.title {
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+h2 {
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* NAVIGATION */
+nav {
+    text-align: center;
+    margin: 10px 0;
+}
+
+nav a {
+    color: navy;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: brown;
+}
+
+/* GALLERY MAIN WRAPPER */
+.gallery {
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* --- POSITIONING EXAMPLES — CITIES 1–5 --- */
+
+.positioning-examples {
+    position: relative;
+    height: 1600px; /* REQUIRED for sticky to stop at City 5 */
+    margin-bottom: 50px;
+}
+
+.artwork img {
+    width: 250px;
+    border: 3px solid #333;
+    border-radius: 8px;
+}
+
+.artwork figcaption {
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* City 1 */
+.artwork.relative {
+    position: relative;
+    top: 0;
+}
+
+/* City 2 */
+.artwork.absolute {
+    position: absolute;
+    top: 100px;
+    right: 100px;
+}
+
+/* City 3 — IMPORTANT: STICKY */
+.artwork.sticky {
+    position: sticky;
+    top: 150px; /* controls how high it sticks */
+    z-index: 10;
+}
+
+/* City 4 */
+.artwork.static {
+    position: static;
+    margin-top: 200px;
+}
+
+/* City 5 — scrollable box */
+.iframe-box {
+    width: 420px;
+    height: 280px;
+    margin: 40px auto;
+    border: 3px solid #333;
+    border-radius: 8px;
+    overflow: scroll; /* required */
+}
+
+.art-iframe {
+    width: 600px;
+    height: auto;
+}
+
+
+/* --- GREEN MESSAGE BOX --- */
+.floating-box {
+    width: 300px;
+    background-color: rgba(0, 128, 128, 0.8);
+    color: white;
+    padding: 15px;
+    margin: 40px auto;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* --- Z-INDEX STACK — CITIES 6–10 --- */
+
+.z-stack-inline {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin: 60px auto;
+}
+
+.z-box {
+    position: relative;
+    margin-left: -80px; /* overlap */
+    text-align: center;
+}
+
+.z-box:first-child {
+    margin-left: 0;
+}
+
+.z-box img {
+    width: 200px;
+    border: 3px solid #333;
+    border-radius: 8px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.z-box img:hover {
+    transform: scale(1.05);
+}
+
+.z-n1 { z-index: -1; }
+.z-o  { z-index: 0; }
+.z-1  { z-index: 1; }
+.z-2  { z-index: 2; }
+.z-3  { z-index: 3; }
+
+/* CAPTIONS */
+.z-box figcaption {
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* FIXED FOOTER */
+.fixed-footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: rgba(34, 34, 34, 0.9);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
